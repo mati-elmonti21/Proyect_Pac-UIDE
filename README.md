@@ -49,4 +49,6 @@ Declaramos que el código de este repositorio fue escrito por los integrantes de
 | Python | Python Software Foundation | Desarrollo del videojuego | PSF License |
 
 ### Uso de IA
-No se usaron herramientas de IA.
+| Herramienta | Para qué la usamos | Qué revisamos o cambiamos nosotros |
+|---|---|---|
+|Claude|	Ayuda para entender los diagramas, un borrador de la validación y del fin de la partida, y revisión de errores|Escribimos y adaptamos los archivos, lo probamos y corregimos errores|
