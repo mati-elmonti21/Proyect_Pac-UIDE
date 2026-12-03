@@ -171,6 +171,10 @@ def determinar_ganador(estado):
         if jugadores[0]["vidas"] > 0:
             return 1
         return 0
+    if jugadores[0]["vidas"] <= 0 and jugadores[1]["vidas"] > 0:
+        return 2
+    if jugadores[1]["vidas"] <= 0 and jugadores[0]["vidas"] > 0:
+        return 1
     puntos1 = jugadores[0]["puntos"]
     puntos2 = jugadores[1]["puntos"]
     if puntos1 > puntos2:
