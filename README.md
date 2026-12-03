@@ -31,9 +31,10 @@ Requiere Python 3. Desde la carpeta del repositorio:
 | DF3 Fin de la partida | [`game_logic.py`, líneas …] | Las condiciones del diagrama se implementaron en Python para comprobar cuándo termina la partida y determinar al ganador. |
 
 ## Video explicativo
-
+Fase 3:
 https://youtu.be/p0p1jJHevd0
-
+Fase 4:
+https://youtu.be/KKgWTPP5omY
 ## Licencia
 
 Este proyecto se distribuye bajo la licencia MIT. El texto completo está en el archivo `LICENSE`.
