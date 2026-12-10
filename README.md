@@ -25,8 +25,8 @@ Se juega por turnos con W (arriba), A (izquierda), S (abajo) y D (derecha) y Ent
 |---|---|---|
 | `juego.py` | Menú que se repite hasta «Salir» y partida completa por turnos (DF1) | Terminado |
 | `game_logic.py` | Lógica del juego en funciones: validación de la jugada (DF2) y fin de la partida (DF3) | Terminado |
-| `server.py` | Servidor del modo multijugador, Jugador 1 | Iniciado |
-| `client.py` | Cliente del modo multijugador, Jugador 2 | Iniciado |
+| `server.py` | Servidor del modo multijugador, Jugador 1 | Terminado |
+| `client.py` | Cliente del modo multijugador, Jugador 2 | Terminado |
 | `diseno/` | Diagramas `.rap` de la Fase 2 | Subido |
 
 ## Funciones
